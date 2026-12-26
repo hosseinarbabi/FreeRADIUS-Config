@@ -1,0 +1,24 @@
+README.md
+  h_6e3353b194470e 1-7
+clients.conf
+  h_6e3353b194470e 1-352
+mods-enabled/eap
+  h_6e3353b194470e 1-1189
+mods-enabled/ldap
+  h_6e3353b194470e 1-736
+proxy.conf
+  h_6e3353b194470e 1-890
+sites-enabled/default
+  h_6e3353b194470e 1-1244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "70cb6e6b0aa9b58c960f9dbf3b2a25147fa5a8b7",
+  "prompts": {},
+  "humans": {
+    "h_6e3353b194470e": {
+      "author": "hosseinarbabi <135499846+hosseinarbabi@users.noreply.github.com>"
+    }
+  }
+}
